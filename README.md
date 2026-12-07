@@ -115,7 +115,7 @@ See the [Test Summary Report](Test-Summary-Report.md) for the detailed exit crit
 | [Requirements](Requirements.md) | 38 simulated functional requirements and business rules (v1.1) |
 | [Test Plan](Test-Plan.md) | Scope, strategy, risks, environment and entry/exit criteria |
 | [Test Conditions and Scenarios](Test-Conditions-and-Scenarios.md) | 47 test conditions and 71 scenarios linked to requirements |
-| [Test Cases and Execution Results](Swag_Labs_Test_Cases_Final.xlsx) | 49 consolidated cases, actual results, status, defect references and execution summary |
+| [ Test Cases and Execution Results ](Swag_Labs_Test_Cases.xlsx) | 49 consolidated cases, actual results, status, defect references and execution summary |
 | [Defect Report](Defect-Report.md) | Reported defects, pending observations and screenshot evidence |
 | [Test Summary Report](Test-Summary-Report.md) | Final execution metrics, coverage, limitations and release recommendation |
 | [Screenshot Evidence](screenshots/) | Original annotated screenshots associated with defect reports |
